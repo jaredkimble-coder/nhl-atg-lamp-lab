@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-11-28T09:25:05.170Z",
- "nights": 58,
+ "updatedAt": "2026-11-29T09:25:04.639Z",
+ "nights": 59,
  "firstDate": "2026-09-29",
- "lastDate": "2026-11-27",
- "playersGraded": 11588,
- "expectedScorers": 1825.4,
+ "lastDate": "2026-11-28",
+ "playersGraded": 11598,
+ "expectedScorers": 1825.8,
  "actualScorers": 1798,
  "calibration": [
   {
    "range": "0-10%",
-   "n": 4131,
+   "n": 4141,
    "predictedPct": 5.3,
    "actualPct": 6.5
   },
@@ -77,9 +77,9 @@
   }
  ],
  "brier": {
-  "pricedPlayers": 11588,
-  "model": 0.1231,
-  "market": 0.1222,
+  "pricedPlayers": 11598,
+  "model": 0.123,
+  "market": 0.1221,
   "note": "lower is better; the market figure uses DraftKings prices as-is (vig not removed), so it is slightly pessimistic for the market"
  },
  "byFlag": [
@@ -109,7 +109,7 @@
   },
   {
    "flag": "Goalie confirmed",
-   "n": 6569,
+   "n": 6571,
    "predictedPct": 16.3,
    "actualPct": 16.4
   },
