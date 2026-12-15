@@ -439,6 +439,7 @@
 {"n":"Justin Barron","t":"STL","p":"D","gp":52,"g":0,"sog":0.6,"base":1,"adj":1.1,"fo":8853,"bfo":9725,"dm":1.1,"gm":1,"delta":0.1,"lam":0.011,"opp":"WPG","sp":{"gp":3,"g":0,"scored_in":0,"atg":0},"pt":"NSH"},
 {"n":"Scott Morrow","t":"NYR","p":"D","gp":29,"g":0,"sog":0.8,"base":1.2,"adj":1.1,"fo":9331,"bfo":8474,"dm":0.92,"gm":0.99,"delta":-0.1,"lam":0.011,"opp":"NJD","sp":{"gp":0,"g":0,"scored_in":0,"atg":0},"pt":""},
 {"n":"Jonas Siegenthaler","t":"NJD","p":"D","gp":82,"g":0,"sog":0.7,"base":0.9,"adj":0.9,"fo":11648,"bfo":11664,"dm":1.09,"gm":0.92,"delta":0,"lam":0.009,"opp":"NYR","sp":{"gp":4,"g":0,"scored_in":0,"atg":0},"pt":""},
+{"n":"Bokondji Imama","t":"FLA","p":"L","gp":32,"g":0,"sog":0.5,"base":1.1,"adj":0.9,"fo":10956,"bfo":8665,"dm":0.92,"gm":0.86,"delta":-0.2,"lam":0.009,"opp":"BOS","sp":{"gp":1,"g":0,"scored_in":0,"atg":0},"pt":""},
 {"n":"Kyle Burroughs","t":"DAL","p":"D","gp":13,"g":0,"sog":0.3,"base":0.9,"adj":0.8,"fo":11730,"bfo":11662,"dm":0.94,"gm":1.05,"delta":0,"lam":0.008,"opp":"WSH","sp":{"gp":0,"g":0,"scored_in":0,"atg":0},"pt":""},
 {"n":"Conor Timmins","t":"BUF","p":"D","gp":39,"g":0,"sog":1.1,"base":0.7,"adj":0.7,"fo":14591,"bfo":13482,"dm":0.98,"gm":0.94,"delta":-0.1,"lam":0.007,"opp":"CGY","sp":{"gp":2,"g":0,"scored_in":0,"atg":0},"pt":""},
 {"n":"Daemon Hunt","t":"NSH","p":"D","gp":32,"g":0,"sog":0.6,"base":0.9,"adj":0.7,"fo":14593,"bfo":11346,"dm":0.86,"gm":0.9,"delta":-0.2,"lam":0.007,"opp":"SEA","sp":{"gp":2,"g":0,"scored_in":0,"atg":0},"pt":"MIN"},
