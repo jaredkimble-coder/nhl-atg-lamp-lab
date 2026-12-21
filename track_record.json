@@ -1,85 +1,85 @@
 {
- "updatedAt": "2026-12-20T09:25:03.935Z",
- "nights": 80,
+ "updatedAt": "2026-12-21T09:25:04.214Z",
+ "nights": 81,
  "firstDate": "2026-09-29",
- "lastDate": "2026-12-19",
- "playersGraded": 16159,
- "expectedScorers": 2529.6,
- "actualScorers": 2535,
+ "lastDate": "2026-12-20",
+ "playersGraded": 16443,
+ "expectedScorers": 2573,
+ "actualScorers": 2581,
  "calibration": [
   {
    "range": "0-10%",
-   "n": 5837,
+   "n": 5939,
    "predictedPct": 5.3,
    "actualPct": 6.9
   },
   {
    "range": "10-15%",
-   "n": 2732,
+   "n": 2786,
    "predictedPct": 12.5,
    "actualPct": 12.9
   },
   {
    "range": "15-20%",
-   "n": 2535,
+   "n": 2583,
    "predictedPct": 17.4,
-   "actualPct": 17.3
+   "actualPct": 17.5
   },
   {
    "range": "20-25%",
-   "n": 2022,
+   "n": 2049,
    "predictedPct": 22.3,
-   "actualPct": 22.2
+   "actualPct": 22.1
   },
   {
    "range": "25-30%",
-   "n": 1254,
+   "n": 1280,
    "predictedPct": 27.3,
-   "actualPct": 24.8
+   "actualPct": 24.7
   },
   {
    "range": "30-40%",
-   "n": 1411,
+   "n": 1434,
    "predictedPct": 34.1,
-   "actualPct": 31
+   "actualPct": 30.9
   },
   {
    "range": "40-+%",
-   "n": 368,
+   "n": 372,
    "predictedPct": 44,
-   "actualPct": 40.2
+   "actualPct": 40.6
   }
  ],
  "plusEv": [
   {
    "minEdgePts": 0.0001,
-   "n": 4399,
-   "hits": 650,
+   "n": 4475,
+   "hits": 663,
    "hitPct": 14.8,
-   "units": -590.75,
-   "roiPct": -13.4
+   "units": -575.75,
+   "roiPct": -12.9
   },
   {
    "minEdgePts": 3,
-   "n": 1663,
-   "hits": 274,
-   "hitPct": 16.5,
-   "units": -166.63,
-   "roiPct": -10
+   "n": 1687,
+   "hits": 277,
+   "hitPct": 16.4,
+   "units": -157.88,
+   "roiPct": -9.4
   },
   {
    "minEdgePts": 5,
-   "n": 762,
-   "hits": 131,
-   "hitPct": 17.2,
-   "units": -82.78,
-   "roiPct": -10.9
+   "n": 774,
+   "hits": 132,
+   "hitPct": 17.1,
+   "units": -85.28,
+   "roiPct": -11
   }
  ],
  "brier": {
-  "pricedPlayers": 16159,
-  "model": 0.1244,
-  "market": 0.1234,
+  "pricedPlayers": 16443,
+  "model": 0.1245,
+  "market": 0.1235,
   "note": "lower is better; the market figure uses DraftKings prices as-is (vig not removed), so it is slightly pessimistic for the market"
  },
  "byFlag": [
@@ -91,15 +91,15 @@
   },
   {
    "flag": "Due",
-   "n": 404,
-   "predictedPct": 21.6,
-   "actualPct": 26.5
+   "n": 407,
+   "predictedPct": 21.7,
+   "actualPct": 26.8
   },
   {
    "flag": "PP1",
-   "n": 4722,
+   "n": 4807,
    "predictedPct": 25.2,
-   "actualPct": 26.2
+   "actualPct": 26.1
   },
   {
    "flag": "Day-to-day",
@@ -109,13 +109,13 @@
   },
   {
    "flag": "Goalie confirmed",
-   "n": 9095,
+   "n": 9217,
    "predictedPct": 16.1,
    "actualPct": 16.6
   },
   {
    "flag": "Easy matchup",
-   "n": 1333,
+   "n": 1345,
    "predictedPct": 27.4,
    "actualPct": 24.4
   }
