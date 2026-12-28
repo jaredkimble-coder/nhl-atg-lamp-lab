@@ -1,123 +1,123 @@
 {
- "updatedAt": "2026-12-28T09:25:09.775Z",
- "nights": 6,
+ "updatedAt": "2026-12-28T13:25:08.443Z",
+ "nights": 9,
  "firstDate": "2026-09-29",
- "lastDate": "2026-10-04",
- "playersGraded": 1144,
- "expectedScorers": 180.2,
- "actualScorers": 186,
+ "lastDate": "2026-10-07",
+ "playersGraded": 1656,
+ "expectedScorers": 261.5,
+ "actualScorers": 267,
  "calibration": [
   {
    "range": "0-10%",
-   "n": 406,
-   "predictedPct": 5.6,
-   "actualPct": 8.4
+   "n": 590,
+   "predictedPct": 5.5,
+   "actualPct": 7.1
   },
   {
    "range": "10-15%",
-   "n": 197,
+   "n": 272,
    "predictedPct": 12.5,
-   "actualPct": 15.2
+   "actualPct": 14
   },
   {
    "range": "15-20%",
-   "n": 177,
-   "predictedPct": 17.5,
-   "actualPct": 16.9
+   "n": 267,
+   "predictedPct": 17.4,
+   "actualPct": 18.7
   },
   {
    "range": "20-25%",
-   "n": 146,
-   "predictedPct": 22.3,
-   "actualPct": 22.6
+   "n": 211,
+   "predictedPct": 22.4,
+   "actualPct": 21.3
   },
   {
    "range": "25-30%",
-   "n": 99,
+   "n": 138,
    "predictedPct": 27.3,
-   "actualPct": 20.2
+   "actualPct": 22.5
   },
   {
    "range": "30-40%",
-   "n": 97,
-   "predictedPct": 33.8,
-   "actualPct": 28.9
+   "n": 144,
+   "predictedPct": 33.7,
+   "actualPct": 31.9
   },
   {
    "range": "40-+%",
-   "n": 22,
-   "predictedPct": 43.7,
-   "actualPct": 50
+   "n": 34,
+   "predictedPct": 43.1,
+   "actualPct": 44.1
   }
  ],
  "plusEv": [
   {
    "minEdgePts": 0.0001,
-   "n": 312,
-   "hits": 43,
-   "hitPct": 13.8,
-   "units": -14.05,
-   "roiPct": -4.5
+   "n": 456,
+   "hits": 59,
+   "hitPct": 12.9,
+   "units": -72.5,
+   "roiPct": -15.9
   },
   {
    "minEdgePts": 3,
-   "n": 122,
-   "hits": 20,
-   "hitPct": 16.4,
-   "units": -11.55,
+   "n": 175,
+   "hits": 29,
+   "hitPct": 16.6,
+   "units": -16.65,
    "roiPct": -9.5
   },
   {
    "minEdgePts": 5,
-   "n": 52,
-   "hits": 8,
-   "hitPct": 15.4,
-   "units": -8.6,
-   "roiPct": -16.5
+   "n": 74,
+   "hits": 13,
+   "hitPct": 17.6,
+   "units": -6.15,
+   "roiPct": -8.3
   }
  ],
  "brier": {
-  "pricedPlayers": 1144,
-  "model": 0.1294,
-  "market": 0.1276,
+  "pricedPlayers": 1656,
+  "model": 0.1269,
+  "market": 0.1247,
   "note": "lower is better; the market figure uses DraftKings prices as-is (vig not removed), so it is slightly pessimistic for the market"
  },
  "byFlag": [
   {
    "flag": "Hot",
-   "n": 92,
+   "n": 125,
    "predictedPct": 20.5,
-   "actualPct": 18.5
+   "actualPct": 23.2
   },
   {
    "flag": "Due",
-   "n": 17,
-   "predictedPct": 23.3,
-   "actualPct": 35.3
+   "n": 26,
+   "predictedPct": 24.1,
+   "actualPct": 38.5
   },
   {
    "flag": "PP1",
-   "n": 331,
+   "n": 482,
    "predictedPct": 25.5,
-   "actualPct": 26.6
+   "actualPct": 28
   },
   {
    "flag": "Day-to-day",
-   "n": 4,
-   "predictedPct": 13.5,
-   "actualPct": 25
+   "n": 5,
+   "predictedPct": 12.3,
+   "actualPct": 20
   },
   {
    "flag": "Goalie confirmed",
-   "n": 515,
-   "predictedPct": 16.5,
-   "actualPct": 18.6
+   "n": 860,
+   "predictedPct": 16.4,
+   "actualPct": 18.1
   },
   {
    "flag": "Easy matchup",
-   "n": 120,
-   "predictedPct": 27,
-   "actualPct": 22.5
+   "n": 147,
+   "predictedPct": 27.7,
+   "actualPct": 26.5
   }
  ],
  "notes": "Only players who appeared in a box score are graded (sportsbooks void bets on players who do not play). Snapshots hold each player's last pre-game numbers. Edge = model % minus the price's implied %, recomputed at grading time."
